@@ -1,3 +1,16 @@
-Project Name: Student Management System
-Project Status: Initial Development
-Project Description: A system to manage student records and information.
+Project Name: Student Management System (SMS)
+
+Project Status: Development in Progress
+
+Project Description:
+A Python-based Student Management System designed to manage student information efficiently.
+
+Main Features:
+1. Student Registration
+2. Student Profile Management
+3. Display Student Name and Department
+
+Project Objectives:
+1. Simplify student information management.
+2. Organize student records.
+3. Provide clear and structured student information.
