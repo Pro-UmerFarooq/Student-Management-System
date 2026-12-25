@@ -1,4 +1,4 @@
-# Student-Management-System#
+# Student-Management-System
 A Student Management System developed using Python as part of Software Construction Lab Session 9.
 
 ## Project Objectives
