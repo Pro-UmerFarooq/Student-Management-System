@@ -1,0 +1,3 @@
+Project Name: Student Management System
+Project Status: Initial Development
+Project Description: A system to manage student records and information.
